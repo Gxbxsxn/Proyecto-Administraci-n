@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Register - Precálculo App</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #f8f9fa;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .auth-page {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+    }
+    .auth-page h2 {
+      margin-bottom: 30px;
+      font-weight: 700;
+      color: #0d6efd;
+    }
+    .auth-page input {
+      width: 100%;
+      padding: 12px 15px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ced4da;
+      font-size: 14px;
+    }
+    .auth-page button {
+      width: 100%;
+      padding: 12px;
+      border-radius: 6px;
+      border: none;
+      background-color: #0d6efd;
+      color: #fff;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .auth-page button:hover {
+      background-color: #0b5ed7;
+    }
+    .auth-page p {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+    .muted {
+      margin-top: 10px;
+      font-size: 13px;
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <main class="auth-page">
+    <h2>Registrarse</h2>
+    <input id="reg-username" placeholder="Usuario" />
+    <input id="reg-password" placeholder="Contraseña" type="password" />
+    <button id="reg-btn">Crear cuenta</button>
+    <p>¿Ya tienes cuenta? <a href="login.html">Entrar</a></p>
+    <div id="reg-msg" class="muted"></div>
+  </main>
+
+  <script>
+    document.getElementById("reg-btn").addEventListener("click", function() {
+      const username = document.getElementById("reg-username").value.trim();
+      const password = document.getElementById("reg-password").value.trim();
+      const msg = document.getElementById("reg-msg");
+
+      if (!username || !password) {
+        msg.textContent = "Por favor completa todos los campos.";
+        return;
+      }
+
+      // Simulación de base de datos con localStorage
+      const usuarios = JSON.parse(localStorage.getItem("usuarios") || "[]");
+
+      if (usuarios.find(u => u.user === username)) {
+        msg.textContent = "El usuario ya existe.";
+        return;
+      }
+
+      // Guardar nuevo usuario
+      usuarios.push({ user: username, pass: password });
+      localStorage.setItem("usuarios", JSON.stringify(usuarios));
+
+      msg.style.color = "green";
+      msg.textContent = "¡Cuenta creada con éxito! Redirigiendo al login...";
+
+      setTimeout(() => {
+        window.location.href = "login.html";
+      }, 1500);
+    });
+  </script>
+</body>
+</html>

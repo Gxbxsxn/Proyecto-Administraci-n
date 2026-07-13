@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DJGAS | Contacto</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top nav-glass">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="e82274af-e0e4-43de-b84f-57e6ce9fb185.png" class="brand-logo" alt="DJGAS">
+        <span class="brand-text">DJGAS</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="empresa.html">Empresa</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="venta.html">Venta</a></li>
+          <li class="nav-item"><a class="nav-link" href="alquiler.html">Alquiler</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero hero-contacto">
+    <div class="container py-5 position-relative">
+      <h1 class="text-white mb-1">Contacto y Cotización</h1>
+      <p class="text-white-70 mb-0">Soporte • Validación • Seguimiento (enfoque procesos administrativos).</p>
+    </div>
+  </header>
+
+  <section class="section-pad" id="formulario">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="card card-soft">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+                <h5 class="mb-0"><i class="bi bi-envelope-paper me-2 text-brand"></i>Enviar solicitud</h5>
+                <span class="chip chip-dark"><i class="bi bi-lock me-1"></i> Datos protegidos</span>
+              </div>
+
+              <!-- Interés guardado desde Venta/Alquiler -->
+              <div class="alert alert-tech mb-3">
+                <strong>Interés seleccionado:</strong>
+                <span id="interestText">Ninguno (puedes elegir un vehículo en Venta/Alquiler).</span>
+              </div>
+
+              <form id="contactForm" class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Nombre</label>
+                  <input id="c_name" type="text" class="form-control" placeholder="Tu nombre" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Correo</label>
+                  <input id="c_email" type="email" class="form-control" placeholder="tucorreo@email.com" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Teléfono</label>
+                  <input id="c_phone" type="tel" class="form-control" placeholder="+502..." required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Motivo</label>
+                  <select id="c_reason" class="form-select" required>
+                    <option value="" selected disabled>Selecciona</option>
+                    <option>Venta</option>
+                    <option>Alquiler</option>
+                    <option>Proceso administrativo / Cotización</option>
+                    <option>Soporte</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Mensaje</label>
+                  <textarea id="c_message" class="form-control" rows="4" placeholder="Escribe tu solicitud..." required></textarea>
+                </div>
+
+                <div class="col-12">
+                  <button class="btn btn-brand w-100 btn-lg" type="submit">
+                    Enviar solicitud <i class="bi bi-send ms-1"></i>
+                  </button>
+                  <p class="text-muted small mt-2 mb-0">
+                    Si no tienes EmailJS configurado, se abrirá tu correo con el mensaje armado (mailto).
+                  </p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="row g-4">
+            <div class="col-12">
+              <div class="card card-gradient">
+                <div class="card-body p-4">
+                  <div class="d-flex align-items-center gap-3">
+                    <img src="e82274af-e0e4-43de-b84f-57e6ce9fb185.png" class="mini-logo-lg" alt="DJGAS">
+                    <div>
+                      <h5 class="mb-1 text-white">DJGAS Soporte</h5>
+                      <p class="mb-0 text-white-80">Cotizaciones • Validación • Seguimiento</p>
+                    </div>
+                  </div>
+                  <hr class="hr-glow my-3">
+
+                  <div class="d-flex flex-column gap-2">
+                    <a class="btn btn-outline-glow" href="tel:+502437606764">
+                      <i class="bi bi-telephone me-2"></i> +502-437-60-67-64
+                    </a>
+                    <a class="btn btn-outline-glow" target="_blank"
+                       href="https://wa.me/502437606764?text=Hola%20DJGAS,%20quiero%20una%20cotizaci%C3%B3n.">
+                      <i class="bi bi-whatsapp me-2"></i> WhatsApp
+                    </a>
+                  </div>
+
+                  <div class="mt-3 text-white-70 small">
+                    Horario: Lun–Vie 8:00–18:00 • Sáb 9:00–13:00
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="card card-soft">
+                <div class="card-body p-4">
+                  <h6 class="mb-2"><i class="bi bi-diagram-3 me-2 text-brand"></i> Estado de cotización</h6>
+                  <p class="text-muted mb-0">
+                    “Tu solicitud está siendo validada por un agente de servicio técnico.
+                    Te estaremos contactando por correo.”
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-tech">
+    <div class="container py-4 text-center text-white-70 small">© 2026 DJGAS</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- (OPCIONAL) EmailJS: descomentá si lo vas a usar -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>

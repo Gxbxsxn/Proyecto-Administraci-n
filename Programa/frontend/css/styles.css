@@ -1,0 +1,147 @@
+/* ======== ESTILO GENERAL ======== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  color: #1a1a1a;
+}
+
+/* ======== NAVBAR ======== */
+.navbar-brand span {
+  color: #ff9f1c;
+}
+.nav-link {
+  color: #555 !important;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #007bff !important;
+}
+
+/* ======== HERO ======== */
+.hero {
+  background: linear-gradient(to right, #ffffff 0%, #eef4ff 100%);
+  min-height: 20vh;
+  padding-top: 20px;
+}
+.hero-img {
+  max-width: 400px;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* ======== SECCIONES ======== */
+.section {
+  padding: 80px 0;
+}
+.card {
+  border: none;
+  border-radius: 12px;
+}
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #0056d2;
+}
+.btn-warning {
+  background-color: #ff9f1c;
+  border: none;
+}
+.btn-warning:hover {
+  background-color: #ff8500;
+}
+
+/* ======== CALCULADORA ======== */
+.calc-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+/* ======== CHAT IA ======== */
+.chat-box {
+  background: #f4f6f8;
+  height: 300px;
+  overflow-y: auto;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: left;
+}
+.message {
+  margin: 10px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  max-width: 85%;
+}
+.message.bot {
+  background-color: #e9f2ff;
+  color: #003d99;
+}
+.message.user {
+  background-color: #007bff;
+  color: #fff;
+  margin-left: auto;
+}
+
+/* ======== LOGO PRECÁLCULO IA ======== */
+.logo-img {
+  height: 95px;
+  width: auto;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 6px rgba(0, 123, 255, 0.3));
+}
+
+/* Versión central grande (por si usas el logo solo) */
+.logo-central {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 50px auto;
+}
+
+.logo-central img {
+  width: 130px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.logo-central h1 {
+  font-weight: 700;
+  font-size: 2rem;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.logo-central span {
+  color: #007bff;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* Ajuste de marca en navbar */
+.navbar-brand .text-primary {
+  color: #007bff !important;
+}
+.navbar-brand .text-warning {
+  color: #ff9f1c !important;
+}
+
+/* ======== FOOTER ======== */
+footer {
+  font-size: 0.9rem;
+}

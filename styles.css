@@ -1,0 +1,419 @@
+/* =====================================================
+   DJGAS - CSS ÚNICO (para index, empresa, servicios,
+   venta, contacto) - Stable + Modern + Logo Colors
+===================================================== */
+
+:root{
+  --bg0:#070A0F;
+  --bg1:#0B1220;
+  --panel:#0F172A;
+
+  --text:#EAF2FF;
+  --muted:rgba(255,255,255,.72);
+
+  --red:#E10600;
+  --cyan:#13C7FF;
+
+  --radius:18px;
+  --radius-sm:14px;
+
+  --shadow:0 18px 55px rgba(0,0,0,.35);
+  --shadow-soft:0 12px 30px rgba(10,20,40,.12);
+
+  --borderW:1px solid rgba(255,255,255,.12);
+}
+
+/* ---------- RESET BÁSICO ---------- */
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+img{ max-width:100%; display:block; }
+a{ text-decoration:none; }
+
+/* ---------- BODY (NO PELEA CON BOOTSTRAP) ---------- */
+body{
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background:#f5f7fb;
+  color:#0b1220;
+  overflow-x:hidden;
+}
+
+/* Helpers */
+.section-pad{ padding:80px 0; }
+.bg-soft{ background:linear-gradient(180deg,#ffffff,#f3f6fb); }
+.text-white-70{ color:rgba(255,255,255,.70)!important; }
+.text-white-80{ color:rgba(255,255,255,.85)!important; }
+.text-brand{ color:var(--red)!important; }
+.accent-cyan{ color:var(--cyan); }
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+.nav-glass{
+  background: rgba(7,10,15,.78);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.brand-logo{
+  width:42px;
+  height:42px;
+  object-fit:cover;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,.14);
+}
+
+.brand-text{
+  font-weight: 800;
+  letter-spacing:.35px;
+  color:#fff;
+}
+
+/* links */
+.navbar .nav-link{
+  color: rgba(255,255,255,.86);
+  font-weight:600;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active{
+  color:#fff;
+}
+
+/* =====================================================
+   BOTONES
+===================================================== */
+.btn-brand{
+  background: linear-gradient(135deg, var(--red), #ff2a2a);
+  color:#fff;
+  border:none;
+  font-weight:800;
+  box-shadow: 0 12px 30px rgba(225,6,0,.20);
+}
+.btn-brand:hover{
+  filter:brightness(1.06);
+  color:#fff;
+}
+
+.btn-outline-glow{
+  border:1px solid rgba(19,199,255,.65);
+  color:#fff;
+  background: rgba(19,199,255,.08);
+  font-weight:700;
+}
+.btn-outline-glow:hover{
+  background: rgba(19,199,255,.16);
+  color:#fff;
+}
+
+/* =====================================================
+   HERO (index)
+===================================================== */
+.hero-section{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(1200px 600px at 18% 10%, rgba(19,199,255,.22), transparent 60%),
+    radial-gradient(1100px 600px at 85% 15%, rgba(225,6,0,.20), transparent 60%),
+    linear-gradient(180deg, var(--bg1), var(--bg0));
+}
+
+/* Fondo con foto + overlay */
+.hero-overlay{
+  position:absolute; inset:0;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,.66), rgba(0,0,0,.35)),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=70");
+  background-size:cover;
+  background-position:center;
+  opacity:.38;
+  pointer-events:none;
+}
+
+.hero-wave{
+  height:28px;
+  background: linear-gradient(90deg, rgba(19,199,255,.22), rgba(225,6,0,.22));
+  filter: blur(10px);
+  opacity:.9;
+}
+
+/* Badge tech */
+.badge-tech{
+  background: linear-gradient(135deg, var(--red), #ff2a2a);
+  border:1px solid rgba(255,255,255,.14);
+  padding:.55rem .85rem;
+  border-radius:999px;
+  color:#fff;
+  font-weight:700;
+}
+
+.badge-outline{
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.14);
+  color: rgba(255,255,255,.85);
+  border-radius:999px;
+  padding:.45rem .7rem;
+  font-weight:600;
+}
+
+/* Stats */
+.hero-stats{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.stat{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 12px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,.10);
+  background: rgba(255,255,255,.06);
+}
+.stat-icon{
+  width:38px;height:38px;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  color:#fff;
+  background: linear-gradient(135deg, rgba(19,199,255,.20), rgba(225,6,0,.18));
+}
+.stat-title{ color:#fff; font-weight:800; font-size:.95rem; line-height:1.1; }
+.stat-sub{ color:rgba(255,255,255,.72); font-size:.85rem; }
+
+/* =====================================================
+   GLASS CARD (quote)
+===================================================== */
+.glass{
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.hero-card{ border-radius: var(--radius); }
+
+.mini-logo{
+  width:44px; height:44px;
+  object-fit:cover;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,.14);
+}
+
+.mini-logo-lg{
+  width:58px; height:58px;
+  object-fit:cover;
+  border-radius:16px;
+  border:1px solid rgba(255,255,255,.14);
+}
+
+.chip{
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.14);
+  color: rgba(255,255,255,.85);
+  border-radius:999px;
+  padding:.35rem .65rem;
+  font-size:.85rem;
+  font-weight:700;
+}
+
+/* HR con brillo */
+.hr-glow{
+  border:0;
+  height:1px;
+  background: linear-gradient(90deg, transparent, rgba(19,199,255,.35), rgba(225,6,0,.35), transparent);
+  opacity:1;
+}
+
+/* Inputs oscuros */
+.input-dark{
+  background: rgba(255,255,255,.06) !important;
+  border: 1px solid rgba(255,255,255,.14) !important;
+  color:#fff !important;
+}
+.input-dark::placeholder{ color:rgba(255,255,255,.6); }
+.input-dark:focus{
+  border-color: rgba(19,199,255,.6) !important;
+  box-shadow: 0 0 0 .25rem rgba(19,199,255,.15) !important;
+}
+
+/* =====================================================
+   PAGE HERO (empresa/servicios/venta/contacto)
+===================================================== */
+.page-hero{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 12% 15%, rgba(19,199,255,.22), transparent 60%),
+    radial-gradient(900px 520px at 88% 15%, rgba(225,6,0,.18), transparent 60%),
+    linear-gradient(180deg, var(--bg1), var(--bg0));
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.page-hero::before{
+  content:"";
+  position:absolute; inset:0;
+  background: linear-gradient(180deg, rgba(0,0,0,.62), rgba(0,0,0,.40));
+}
+
+.page-hero::after{
+  content:"";
+  position:absolute; inset:0;
+  opacity:.18;
+  background-size:cover;
+  background-position:center;
+  filter:saturate(1.05);
+}
+
+.page-hero .container{ position:relative; }
+
+.hero-empresa::after{
+  background-image:url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=70");
+}
+.hero-servicios::after{
+  background-image:url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=70");
+}
+.hero-venta::after{
+  background-image:url("https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1600&q=70");
+}
+.hero-contacto::after{
+  background-image:url("https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1600&q=70");
+}
+
+/* =====================================================
+   CARDS (mini secciones + contenido)
+===================================================== */
+.card-soft{
+  border:1px solid rgba(15,23,42,.10);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  background:#fff;
+}
+
+.card-glow{
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, #ffffff, #f7f9ff);
+  border: 1px solid rgba(19,199,255,.20);
+  box-shadow: var(--shadow-soft);
+}
+
+.card-gradient{
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,.12);
+  background: linear-gradient(135deg, rgba(225,6,0,.95), rgba(19,199,255,.90));
+  box-shadow: var(--shadow);
+}
+
+.hover-lift{
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.hover-lift:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 22px 55px rgba(10,20,40,.15);
+}
+
+/* Icon bubble */
+.icon-bubble{
+  width:46px;height:46px;
+  border-radius:16px;
+  display:grid;
+  place-items:center;
+  color:#0b1220;
+  background: linear-gradient(135deg, rgba(19,199,255,.22), rgba(225,6,0,.16));
+  border:1px solid rgba(19,199,255,.25);
+}
+
+/* Kicker (título pequeño) */
+.kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-weight:800;
+  letter-spacing:.6px;
+  text-transform:uppercase;
+  font-size:.78rem;
+  color:#0b1220;
+  margin-bottom:.35rem;
+}
+.kicker .dot{
+  width:9px;height:9px;
+  border-radius:999px;
+  background: linear-gradient(135deg, var(--red), var(--cyan));
+}
+
+/* =====================================================
+   VENTA: cards de carro
+===================================================== */
+.car-card{
+  border-radius: var(--radius);
+  overflow:hidden;
+  border: 1px solid rgba(15,23,42,.08);
+  box-shadow: var(--shadow-soft);
+}
+.car-card img{
+  height: 210px;
+  object-fit: cover;
+}
+.car-card:hover{
+  transform: translateY(-6px);
+  transition: .22s ease;
+  box-shadow: 0 22px 55px rgba(10,20,40,.16);
+}
+
+.price{
+  font-weight:900;
+  color: var(--red);
+}
+.price-rent{
+  font-weight:900;
+  color: var(--cyan);
+}
+
+/* Tags */
+.tag{
+  font-size:.76rem;
+  font-weight:800;
+  padding:.25rem .6rem;
+  border-radius:999px;
+  border:1px solid rgba(15,23,42,.10);
+}
+.tag-modern{ background: rgba(19,199,255,.12); color:#0b1220; }
+.tag-lux{ background: rgba(11,18,32,.06); color:#0b1220; }
+.tag-super{ background: rgba(225,6,0,.12); color:#0b1220; }
+
+/* =====================================================
+   CONTACTO
+===================================================== */
+.alert-tech{
+  background: rgba(19,199,255,.10);
+  border: 1px solid rgba(19,199,255,.22);
+  color:#0b1220;
+  border-radius: var(--radius-sm);
+}
+
+.chip-dark{
+  background: rgba(11,18,32,.06);
+  border:1px solid rgba(11,18,32,.12);
+  color:#0b1220;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+.footer-tech{
+  background: linear-gradient(180deg, var(--bg1), var(--bg0));
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+.footer-tech *{ color: rgba(255,255,255,.82); }
+
+/* =====================================================
+   RESPONSIVE (anti-torcido)
+===================================================== */
+@media (max-width: 991px){
+  .hero-stats{ gap:10px; }
+  .stat{ width:100%; }
+  .brand-text{ display:none; } /* para que no se rompa en móvil */
+}
+
+@media (max-width: 575px){
+  .section-pad{ padding:55px 0; }
+}
